@@ -1,0 +1,35 @@
+node_modules/
+build/
+dist/
+coverage/
+.DS_Store
+*.log
+.env*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# Sensitive credentials, tokens, keys, device info & proxies
+accounts.json
+accounts_*.json
+public/assets/aistudio/accounts_27f1b567.json
+token_cache.json
+token_cache_*.json
+public/assets/aistudio/token_cache_f924f161.json
+devices.json
+devices_*.json
+public/assets/aistudio/devices_67b15532.json
+proxy.txt
+proxy_*.txt
+public/assets/aistudio/proxy_46cf6a70.txt
+*.pem
+*.key
+secrets.*
+credentials.*
+
